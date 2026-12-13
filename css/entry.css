@@ -106,6 +106,7 @@
   line-height: 1.4;
 }
 .entry-field input,
+.entry-field select,
 .entry-field textarea {
   width: 100%;
   background: #f3f3f3;
@@ -115,6 +116,95 @@
   font-size: 14px;
   font-family: inherit;
   border-radius: 2px;
+}
+.entry-field select {
+  appearance: none;
+  background-image: linear-gradient(45deg, transparent 50%, #666 50%), linear-gradient(135deg, #666 50%, transparent 50%);
+  background-position: calc(100% - 18px) calc(50% - 3px), calc(100% - 12px) calc(50% - 3px);
+  background-size: 6px 6px, 6px 6px;
+  background-repeat: no-repeat;
+}
+.entry-switch {
+  margin: -8px 0 18px;
+  font-size: 13px;
+}
+.entry-switch a {
+  color: #1a6bb5;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.entry-choose {
+  margin-top: 8px;
+}
+.choose-q {
+  font-size: 16px;
+  font-weight: 800;
+  margin-bottom: 14px;
+  color: #222;
+  word-break: keep-all;
+}
+.choose-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.choose-card {
+  display: block;
+  background: #f3f3f3;
+  border: 1px solid #ddd;
+  padding: 18px 14px;
+  color: #222;
+}
+.choose-card b {
+  display: block;
+  font-size: 20px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+.choose-card span {
+  display: block;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #666;
+}
+.choose-card:hover {
+  border-color: #1a6bb5;
+  background: #e8f1fa;
+}
+.choose-note {
+  margin-top: 14px;
+  font-size: 12px;
+  color: #888;
+  line-height: 1.55;
+}
+.entry-period {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 8px;
+  align-items: center;
+}
+.entry-period .hint {
+  grid-column: 1 / -1;
+}
+.period-sep {
+  color: #666;
+  font-weight: 700;
+}
+.yen-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 240px;
+}
+.yen-row input { flex: 1; }
+.yen-unit {
+  font-size: 13px;
+  font-weight: 700;
+  color: #555;
+  white-space: nowrap;
+}
+@media (max-width: 640px) {
+  .choose-grid { grid-template-columns: 1fr; }
 }
 .entry-field input::placeholder,
 .entry-field textarea::placeholder {

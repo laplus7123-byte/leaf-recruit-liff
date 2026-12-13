@@ -16,7 +16,9 @@ Laplus 所有のデモ用採用アカウント向けサンプルサイトです�
 | `recruit.html` | 募集要項一覧 |
 | `recruit-newgrad.html` | 新卒・総合職 |
 | `recruit-mid.html` | 中途（Webディレクター／クリエイティブ） |
-| `entry.html` | エントリー（その場登録） |
+| `entry.html` | エントリー分岐（新卒／中途） |
+| `entry-newgrad.html` | 新卒応募（卒業年月・学校など） |
+| `entry-mid.html` | 中途応募（職歴・年収など） |
 | `faq.html` | FAQ |
 | `sns.html` | SNS導線 |
 | `chat.html` | チャット相談の案内 |

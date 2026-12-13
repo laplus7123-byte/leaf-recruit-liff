@@ -8,6 +8,13 @@
 <link rel="stylesheet" href="css/entry.css">
 <script charset="utf-8" src="https://static.line-scdn.net/liff/edge/2/sdk.js"></script>
 <script src="js/liff-init.js" defer></script>
+<script>
+  (function () {
+    var t = new URLSearchParams(location.search).get("type");
+    if (t === "newgrad") location.replace("entry-newgrad.html");
+    if (t === "mid") location.replace("entry-mid.html");
+  })();
+</script>
 </head>
 <body class="page-entry">
   <header class="entry-head">
@@ -27,150 +34,24 @@
     <p class="entry-demo">デモ会社 · Laplus所有</p>
     <p class="entry-en">ENTRY</p>
     <h1>エントリー</h1>
-    <p class="entry-lead">その場で登録できます。送信内容はデモ用で、本番の選考には使いません。</p>
+    <p class="entry-lead">採用エントリーです。応募区分を選ぶと、それぞれに合わせた応募ページへ進みます。</p>
 
-    <form id="entryForm" class="entry-form" action="thanks.html" method="get" novalidate>
-      <div class="entry-row">
-        <div class="entry-label">
-          <span class="lab">興味のある区分</span>
-          <span class="req">必須</span>
-        </div>
-        <div class="entry-field">
-          <div class="entry-seg">
-            <label><input type="radio" name="type" value="newgrad" checked><span>新卒</span></label>
-            <label><input type="radio" name="type" value="mid"><span>中途</span></label>
-            <label><input type="radio" name="type" value="info"><span>情報収集</span></label>
-          </div>
-        </div>
+    <section class="entry-choose" aria-label="応募区分">
+      <h2 class="choose-q">どちらの採用に応募しますか？</h2>
+      <div class="choose-grid">
+        <a class="choose-card" href="entry-newgrad.html">
+          <b>新卒</b>
+          <span>卒業（予定）年月・学校名・学部学科など</span>
+        </a>
+        <a class="choose-card" href="entry-mid.html">
+          <b>中途</b>
+          <span>職歴・職務内容・現年収・希望年収など</span>
+        </a>
       </div>
-
-      <div class="entry-row">
-        <div class="entry-label">
-          <span class="lab">お名前</span>
-          <span class="req">必須</span>
-        </div>
-        <div class="entry-field">
-          <input id="name" name="name" type="text" required placeholder="山田太郎" autocomplete="name">
-        </div>
-      </div>
-
-      <div class="entry-row">
-        <div class="entry-label">
-          <span class="lab">お名前（フリガナ）</span>
-          <span class="req">必須</span>
-        </div>
-        <div class="entry-field">
-          <input id="kana" name="kana" type="text" required placeholder="ヤマダタロウ" autocomplete="off">
-        </div>
-      </div>
-
-      <div class="entry-row">
-        <div class="entry-label">
-          <span class="lab">学校名・会社名</span>
-        </div>
-        <div class="entry-field">
-          <input id="org" name="org" type="text" placeholder="○○大学 / 株式会社○○">
-          <p class="hint">※任意。在学中の方は学校名、社会人の方は会社名を入力してください。</p>
-        </div>
-      </div>
-
-      <div class="entry-row">
-        <div class="entry-label">
-          <span class="lab">電話番号</span>
-          <span class="req">必須</span>
-        </div>
-        <div class="entry-field">
-          <input id="tel" name="tel" type="tel" required placeholder="090-0000-0000" autocomplete="tel">
-        </div>
-      </div>
-
-      <div class="entry-row">
-        <div class="entry-label">
-          <span class="lab">メールアドレス</span>
-          <span class="req">必須</span>
-        </div>
-        <div class="entry-field">
-          <input id="email" name="email" type="email" required placeholder="example@example.com" autocomplete="email">
-        </div>
-      </div>
-
-      <div class="entry-row">
-        <div class="entry-label">
-          <span class="lab">メールアドレス【確認用】</span>
-          <span class="req">必須</span>
-        </div>
-        <div class="entry-field">
-          <input id="email2" name="email2" type="email" required placeholder="example@example.com" autocomplete="email">
-        </div>
-      </div>
-
-      <div class="entry-row">
-        <div class="entry-label">
-          <span class="lab">ご質問・補足</span>
-          <span class="req">必須</span>
-        </div>
-        <div class="entry-field">
-          <textarea id="note" name="note" required placeholder="気になっている職種や質問など"></textarea>
-        </div>
-      </div>
-
-      <div class="entry-row">
-        <div class="entry-label">
-          <span class="lab">「個人情報の取り扱いについて」に同意する</span>
-          <span class="req">必須</span>
-        </div>
-        <div class="entry-field">
-          <label class="agree">
-            <input id="agree" name="agree" type="checkbox" required>
-            <span>同意する</span>
-          </label>
-          <p class="privacy-link"><a href="#privacy">「個人情報の取り扱いについて」を読む</a></p>
-        </div>
-      </div>
-
-      <div class="entry-actions">
-        <button type="submit">送信する</button>
-      </div>
-      <p id="formError" class="form-error" hidden>入力内容を確認してください。</p>
-    </form>
-
-    <section id="privacy" class="privacy">
-      <h2>個人情報の取り扱いについて</h2>
-      <p>本フォームはデモ用です。送信内容はサーバーに保存されず、本番の選考には使用しません。本番運用時は貴社の個人情報保護方針に差し替えます。</p>
+      <p class="choose-note">※項目は一般的な採用WEB応募を参考にしたデモです。最終項目は先方確認後に決定します。</p>
     </section>
 
     <p class="entry-foot">株式会社採用LINEアカウント（Laplus所有デモ）</p>
   </main>
-
-  <script>
-    (function () {
-      var p = new URLSearchParams(location.search).get("type");
-      if (p) {
-        var el = document.querySelector('input[name="type"][value="' + p + '"]');
-        if (el) el.checked = true;
-      }
-
-      var form = document.getElementById("entryForm");
-      var err = document.getElementById("formError");
-      form.addEventListener("submit", function (e) {
-        var email = document.getElementById("email").value.trim();
-        var email2 = document.getElementById("email2").value.trim();
-        if (email !== email2) {
-          e.preventDefault();
-          err.hidden = false;
-          err.textContent = "メールアドレスが一致しません。";
-          document.getElementById("email2").focus();
-          return;
-        }
-        if (!document.getElementById("agree").checked) {
-          e.preventDefault();
-          err.hidden = false;
-          err.textContent = "個人情報の取り扱いへの同意が必要です。";
-          return;
-        }
-        err.hidden = true;
-      });
-    })();
-  </script>
 </body>
 </html>

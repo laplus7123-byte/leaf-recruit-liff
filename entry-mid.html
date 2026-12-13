@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中途エントリー｜株式会社採用LINEアカウント</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/entry.css">
+<script charset="utf-8" src="https://static.line-scdn.net/liff/edge/2/sdk.js"></script>
+<script src="js/liff-init.js" defer></script>
+</head>
+<body class="page-entry">
+  <header class="entry-head">
+    <div class="entry-head-inner">
+      <a class="entry-logo" href="index.html">採用LINEアカウント</a>
+      <nav class="entry-nav" aria-label="サイトナビ">
+        <a href="index.html">TOP</a>
+        <a href="recruit.html">募集要項</a>
+        <a href="about.html">会社情報</a>
+        <a href="faq.html">FAQ</a>
+        <a href="entry.html" aria-current="page">エントリー</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="entry-main">
+    <p class="entry-demo">デモ会社 · Laplus所有</p>
+    <p class="entry-en">MID-CAREER</p>
+    <h1>中途エントリー</h1>
+    <p class="entry-lead">中途採用の応募フォームです。送信内容はデモ用で、本番の選考には使いません。</p>
+    <p class="entry-switch"><a href="entry-newgrad.html">新卒で応募する方はこちら</a></p>
+
+    <form id="entryForm" class="entry-form" action="thanks.html" method="get" novalidate>
+      <input type="hidden" name="track" value="mid">
+
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">希望職種</span>
+          <span class="req">必須</span>
+        </div>
+        <div class="entry-field">
+          <select id="role" name="role" required>
+            <option value="">選択してください</option>
+            <option value="Webディレクター">Webディレクター</option>
+            <option value="クリエイティブ職">クリエイティブ職（バナー／LP）</option>
+            <option value="その他">その他・相談したい</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">お名前</span>
+          <span class="req">必須</span>
+        </div>
+        <div class="entry-field">
+          <input id="name" name="name" type="text" required placeholder="山田太郎" autocomplete="name">
+        </div>
+      </div>
+
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">お名前（フリガナ）</span>
+          <span class="req">必須</span>
+        </div>
+        <div class="entry-field">
+          <input id="kana" name="kana" type="text" required placeholder="ヤマダタロウ">
+        </div>
+      </div>
+
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">電話番号</span>
+          <span class="req">必須</span>
+        </div>
+        <div class="entry-field">
+          <input id="tel" name="tel" type="tel" required placeholder="090-0000-0000" autocomplete="tel">
+        </div>
+      </div>
+
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">メールアドレス</span>
+          <span class="req">必須</span>
+        </div>
+        <div class="entry-field">
+          <input id="email" name="email" type="email" required placeholder="example@example.com" autocomplete="email">
+        </div>
+      </div>
+
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">メールアドレス【確認用】</span>
+          <span class="req">必須</span>
+        </div>
+        <div class="entry-field">
+          <input id="email2" name="email2" type="email" required placeholder="example@example.com" autocomplete="email">
+        </div>
+      </div>
+
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">就業状況</span>
+          <span class="req">必須</span>
+        </div>
+        <div class="entry-field">
+          <select id="status" name="status" required>
+            <option value="">選択してください</option>
+            <option>就業中</option>
+            <option>離職中</option>
+            <option>職歴なし（第二新卒など）</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">直近の会社名</span>
+          <span class="req">必須</span>
+        </div>
+        <div class="entry-field">
+          <input id="company" name="company" type="text" required placeholder="株式会社○○">
+          <p class="hint">※職歴なしの方は「なし」と入力してください。</p>
+        </div>
+      </div>
+
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">在籍期間</span>
+          <span class="req">必須</span>
+        </div>
+        <div class="entry-field entry-period">
+          <input id="periodFrom" name="periodFrom" type="month" required aria-label="開始年月">
+          <span class="period-sep">〜</span>
+          <input id="periodTo" name="periodTo" type="month" aria-label="終了年月">
+          <p class="hint">※在籍中の方は終了年月を空欄のままで構いません。</p>
+        </div>
+      </div>
+
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">雇用形態</span>
+          <span class="req">必須</span>
+        </div>
+        <div class="entry-field">
+          <select id="empType" name="empType" required>
+            <option value="">選択してください</option>
+            <option>正社員</option>
+            <option>契約社員</option>
+            <option>派遣社員</option>
+            <option>アルバイト・パート</option>
+            <option>その他</option>
+            <option>該当なし</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">職務内容</span>
+          <span class="req">必須</span>
+        </div>
+        <div class="entry-field">
+          <textarea id="duty" name="duty" required placeholder="担当業務・成果など（簡潔で構いません）"></textarea>
+        </div>
+      </div>
+
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">現年収（または直前）</span>
+          <span class="req">必須</span>
+        </div>
+        <div class="entry-field">
+          <div class="yen-row">
+            <input id="salaryNow" name="salaryNow" type="number" min="0" step="1" required placeholder="400" inputmode="numeric">
+            <span class="yen-unit">万円</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">希望年収</span>
+        </div>
+        <div class="entry-field">
+          <div class="yen-row">
+            <input id="salaryWish" name="salaryWish" type="number" min="0" step="1" placeholder="450" inputmode="numeric">
+            <span class="yen-unit">万円</span>
+          </div>
+          <p class="hint">※任意</p>
+        </div>
+      </div>
+
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">転職理由・自己PR</span>
+        </div>
+        <div class="entry-field">
+          <textarea id="pr" name="pr" placeholder="転職理由、自己PR、ご質問など"></textarea>
+          <p class="hint">※任意</p>
+        </div>
+      </div>
+
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">「個人情報の取り扱いについて」に同意する</span>
+          <span class="req">必須</span>
+        </div>
+        <div class="entry-field">
+          <label class="agree">
+            <input id="agree" name="agree" type="checkbox" required>
+            <span>同意する</span>
+          </label>
+          <p class="privacy-link"><a href="#privacy">「個人情報の取り扱いについて」を読む</a></p>
+        </div>
+      </div>
+
+      <div class="entry-actions">
+        <button type="submit">送信する</button>
+      </div>
+      <p id="formError" class="form-error" hidden></p>
+      <p class="choose-note" style="margin-top:16px;">※項目は一般的な中途WEB応募を参考にしたデモです。最終項目は先方確認後に決定します。</p>
+    </form>
+
+    <section id="privacy" class="privacy">
+      <h2>個人情報の取り扱いについて</h2>
+      <p>本フォームはデモ用です。送信内容はサーバーに保存されず、本番の選考には使用しません。本番運用時は貴社の個人情報保護方針に差し替えます。</p>
+    </section>
+
+    <p class="entry-foot">株式会社採用LINEアカウント（Laplus所有デモ）</p>
+  </main>
+
+  <script src="js/entry-validate.js"></script>
+</body>
+</html>

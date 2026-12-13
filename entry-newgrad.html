@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>新卒エントリー｜株式会社採用LINEアカウント</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/entry.css">
+<script charset="utf-8" src="https://static.line-scdn.net/liff/edge/2/sdk.js"></script>
+<script src="js/liff-init.js" defer></script>
+</head>
+<body class="page-entry">
+  <header class="entry-head">
+    <div class="entry-head-inner">
+      <a class="entry-logo" href="index.html">採用LINEアカウント</a>
+      <nav class="entry-nav" aria-label="サイトナビ">
+        <a href="index.html">TOP</a>
+        <a href="recruit.html">募集要項</a>
+        <a href="about.html">会社情報</a>
+        <a href="faq.html">FAQ</a>
+        <a href="entry.html" aria-current="page">エントリー</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="entry-main">
+    <p class="entry-demo">デモ会社 · Laplus所有</p>
+    <p class="entry-en">NEW GRAD</p>
+    <h1>新卒エントリー</h1>
+    <p class="entry-lead">新卒採用の応募フォームです。送信内容はデモ用で、本番の選考には使いません。</p>
+    <p class="entry-switch"><a href="entry-mid.html">中途で応募する方はこちら</a></p>
+
+    <form id="entryForm" class="entry-form" action="thanks.html" method="get" novalidate>
+      <input type="hidden" name="track" value="newgrad">
+
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">希望職種</span>
+          <span class="req">必須</span>
+        </div>
+        <div class="entry-field">
+          <select id="role" name="role" required>
+            <option value="">選択してください</option>
+            <option value="総合職">総合職（2027年卒）</option>
+            <option value="未定">まだ決めていない</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">お名前</span>
+          <span class="req">必須</span>
+        </div>
+        <div class="entry-field">
+          <input id="name" name="name" type="text" required placeholder="山田太郎" autocomplete="name">
+        </div>
+      </div>
+
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">お名前（フリガナ）</span>
+          <span class="req">必須</span>
+        </div>
+        <div class="entry-field">
+          <input id="kana" name="kana" type="text" required placeholder="ヤマダタロウ">
+        </div>
+      </div>
+
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">生年月日</span>
+        </div>
+        <div class="entry-field">
+          <input id="birth" name="birth" type="date">
+          <p class="hint">※任意（選考進めた段階で伺う場合もあります）</p>
+        </div>
+      </div>
+
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">電話番号</span>
+          <span class="req">必須</span>
+        </div>
+        <div class="entry-field">
+          <input id="tel" name="tel" type="tel" required placeholder="090-0000-0000" autocomplete="tel">
+        </div>
+      </div>
+
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">メールアドレス</span>
+          <span class="req">必須</span>
+        </div>
+        <div class="entry-field">
+          <input id="email" name="email" type="email" required placeholder="example@example.com" autocomplete="email">
+        </div>
+      </div>
+
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">メールアドレス【確認用】</span>
+          <span class="req">必須</span>
+        </div>
+        <div class="entry-field">
+          <input id="email2" name="email2" type="email" required placeholder="example@example.com" autocomplete="email">
+        </div>
+      </div>
+
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">学校区分</span>
+          <span class="req">必須</span>
+        </div>
+        <div class="entry-field">
+          <select id="schoolType" name="schoolType" required>
+            <option value="">選択してください</option>
+            <option>大学</option>
+            <option>大学院</option>
+            <option>短大</option>
+            <option>高専</option>
+            <option>専門学校</option>
+            <option>高校</option>
+            <option>その他</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">学校名</span>
+          <span class="req">必須</span>
+        </div>
+        <div class="entry-field">
+          <input id="school" name="school" type="text" required placeholder="○○大学">
+        </div>
+      </div>
+
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">学部・学科</span>
+          <span class="req">必須</span>
+        </div>
+        <div class="entry-field">
+          <input id="faculty" name="faculty" type="text" required placeholder="経済学部 経営学科">
+        </div>
+      </div>
+
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">卒業（予定）年月</span>
+          <span class="req">必須</span>
+        </div>
+        <div class="entry-field">
+          <input id="grad" name="grad" type="month" required>
+          <p class="hint">※在学中の方は卒業見込みの年月を入力してください。</p>
+        </div>
+      </div>
+
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">自己PR・志望動機</span>
+        </div>
+        <div class="entry-field">
+          <textarea id="pr" name="pr" placeholder="自己PRや志望動機、ご質問など"></textarea>
+          <p class="hint">※任意。選考時にあらためて伺う場合もあります。</p>
+        </div>
+      </div>
+
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">「個人情報の取り扱いについて」に同意する</span>
+          <span class="req">必須</span>
+        </div>
+        <div class="entry-field">
+          <label class="agree">
+            <input id="agree" name="agree" type="checkbox" required>
+            <span>同意する</span>
+          </label>
+          <p class="privacy-link"><a href="#privacy">「個人情報の取り扱いについて」を読む</a></p>
+        </div>
+      </div>
+
+      <div class="entry-actions">
+        <button type="submit">送信する</button>
+      </div>
+      <p id="formError" class="form-error" hidden></p>
+      <p class="choose-note" style="margin-top:16px;">※項目は一般的な新卒WEB応募を参考にしたデモです。最終項目は先方確認後に決定します。</p>
+    </form>
+
+    <section id="privacy" class="privacy">
+      <h2>個人情報の取り扱いについて</h2>
+      <p>本フォームはデモ用です。送信内容はサーバーに保存されず、本番の選考には使用しません。本番運用時は貴社の個人情報保護方針に差し替えます。</p>
+    </section>
+
+    <p class="entry-foot">株式会社採用LINEアカウント（Laplus所有デモ）</p>
+  </main>
+
+  <script src="js/entry-validate.js"></script>
+</body>
+</html>
