@@ -3,25 +3,53 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>応募フォーム（仮）</title>
+<title>エントリー｜株式会社採用LINEアカウント</title>
 <link rel="stylesheet" href="css/style.css">
 <script charset="utf-8" src="https://static.line-scdn.net/liff/edge/2/sdk.js"></script>
 <script src="js/liff-init.js" defer></script>
 </head>
 <body>
-  <div class="wrap placeholder">
-    <p class="brand">仮ページ</p>
-    <h1>応募フォーム（仮）</h1>
-    <p class="lead">ここは仮の応募フォームです。<br>本番ではエントリー入力画面に差し替えます。</p>
-    <div class="card">
-      <h2>予定の内容</h2>
-      <ul>
-        <li>新卒／中途／どちらでもない</li>
-        <li>氏名・連絡先</li>
-        <li>送信完了メッセージ</li>
-      </ul>
-    </div>
-    <p class="note">サンプル採用LINEデモ用</p>
+  <div class="wrap">
+    <a class="back" href="index.html">← 採用トップ</a>
+    <p class="demo-tag">デモ会社 · Laplus所有</p>
+    <h1>エントリー</h1>
+    <p class="lead">その場で登録できます。送信内容はデモ用で、本番の選考には使いません。</p>
+
+    <form id="entryForm" action="thanks.html" method="get">
+      <label>興味のある区分</label>
+      <div class="seg">
+        <label><input type="radio" name="type" value="newgrad" checked><span>新卒</span></label>
+        <label><input type="radio" name="type" value="mid"><span>中途</span></label>
+        <label><input type="radio" name="type" value="info"><span>情報収集</span></label>
+      </div>
+
+      <label for="name">お名前</label>
+      <input id="name" name="name" type="text" required placeholder="山田 太郎" autocomplete="name">
+
+      <label for="email">メールアドレス</label>
+      <input id="email" name="email" type="email" required placeholder="you@example.com" autocomplete="email">
+
+      <label for="tel">電話番号（任意）</label>
+      <input id="tel" name="tel" type="tel" placeholder="090-0000-0000" autocomplete="tel">
+
+      <label for="note">ひとこと（任意）</label>
+      <textarea id="note" name="note" placeholder="気になっている職種や質問など"></textarea>
+
+      <button type="submit">送信する</button>
+    </form>
+
+    <p class="note">デモのため、データはサーバーに保存されません。完了画面へ進みます。</p>
+    <p class="foot-demo">株式会社採用LINEアカウント（Laplus所有デモ）</p>
   </div>
+  <script>
+    (function () {
+      var p = new URLSearchParams(location.search).get("type");
+      if (!p) return;
+      var map = { newgrad: "newgrad", mid: "mid", info: "info" };
+      var v = map[p] || p;
+      var el = document.querySelector('input[name="type"][value="' + v + '"]');
+      if (el) el.checked = true;
+    })();
+  </script>
 </body>
 </html>

@@ -1,36 +1,56 @@
-# デモ環境ステータス（2026-12-13）
+# デモ環境ステータス（2026-12-13 更新）
+
+## 所有・サンプル会社
+- **所有: Laplus**
+- **デモ会社名: 株式会社採用LINEアカウント**
+- 用途: その場で友だち追加→アンケート→リッチメニュー→募集要項／エントリーの動線確認
+- 本番の株式会社リーフ様構築では、会社名・文言・URLを差し替える
 
 ## できたこと
-- LIFFエンドポイント直下（`index.html`）は「ここにエントリーページを置く」仮ページ
-- 簡易採用サイト（エントリー／採用／SNS／FAQ／HP）を `liff-site/` に構築
+- 採用サイト一式（トップ／会社／募集要項／エントリー／FAQ／SNS／相談）を `liff-site/` に構築
 - LINEログインチャネル「サンプル採用LIFF」（Channel ID `2013153288`）作成
-- LIFFアプリ「Leaf採用デモ」登録
+- LIFFアプリ登録
   - LIFF ID: `2013153288-SiAuDa7x`
   - LIFF URL: https://liff.line.me/2013153288-SiAuDa7x
   - サイズ: Tall
-- テストOA: @463pryzm（採用LINEテスト）
+- デモOA: @463pryzm（表示名は「採用LINEテスト」→「採用LINEアカウント」へ変更推奨）
 - 提案資料に電通参考スクショ＋デモサイトスクショを反映
 - OAリッチメニュー「採用デモメニュー」を作成し **現在の表示** に設定済み
   - OAMテンプレに上2下3（5区画）が無いため **大・6分割** で実装
   - 区画: エントリー / 採用情報 / SNS / FAQ / 公式HP / メニュー
   - 各リンクは `https://liff.line.me/2013153288-SiAuDa7x/...`
   - 表示期間: 2026/12/13 00:00 – 2026/12/19 23:59
+- **エルメ接続完了**（採用LINEテスト）
+  - Messaging API / Webhook / プロバイダーID / LINEログインチャネル設定済み
+  - タグフォルダ「採用分類」：`新卒`／`中途`／`情報収集`
+  - テンプレート「セグメントアンケート」（採用導線）作成・実機LINEへ送信確認済み
+  - 実機スクショ: `提案資料/assets/brief/21_line_recruit_chat*.png` / `23_line_survey_*.png`
+  - OAMリッチメニュー: `提案資料/assets/brief/22_oam_richmenu.png`（スマホLINE向け。Mac版LINEにはメニュー非表示）
 
-## 公開URL（暫定）
-GitHub Pages は GitHub ログインの2FAで未完了のため、暫定 localtunnel（再起動で変わる）:
-- 現在: https://chatty-seas-turn.loca.lt/
-- LIFFエンドポイントも同じURLに合わせて更新すること（コンソールで差し替え）
+## 公開URL（仮サイト）
+- GitHub Pages: https://laplus7123-byte.github.io/leaf-recruit-liff/
+- リポジトリ: https://github.com/laplus7123-byte/leaf-recruit-liff
+- LIFFエンドポイントも上記に合わせる
 
 ローカル確認: `python3 -m http.server 8797`（`liff-site/`）
 
 ## 残作業（手を動かすところ）
-1. GitHub に `leaf-recruit-liff` を公開 → Pages 有効化（2FA完了後）
-2. LIFF エンドポイントを Pages URL に固定（暫定は tunnel URL に更新）
-3. ~~OA リッチメニューに LIFF URL を割り当て~~ ✅ 済（6区画）
-4. あいさつ・キーワード応答（電通型）の設定
-5. 実機LINEで Tall 表示を確認
+1. ~~GitHub Pages 公開~~ ✅
+2. ~~LIFF エンドポイントを Pages URL に固定~~ ✅
+3. リッチメニューのリンクを Pages URL に揃え直す
+4. アンケート配信（リッチカード）→テキスト返信→タグ付与の実装
+5. ~~エルメ分類タグ作成~~ ✅（新卒／中途／情報収集）
+6. 実機LINEで Tall 表示・タグ付与の通し確認
+7. 自動テキスト（属性別案内）の設定
+
+## 資料
+- `提案資料/採用LINE構築_イメージと実施内容.html`（本資料・ライフトランス株式会社）
+- `提案資料/電通参考_イメージとやること.html`（旧・参考用）
 
 ## 提案用スクショ
 - `提案資料/assets/demo/hub_sp.png` ほか
 - `提案資料/assets/dentsu_*.jpg`
 - `提案資料/assets/richmenu_demo.png`
+- `提案資料/assets/brief/10_elme_tags.png`（タグ管理）
+- `提案資料/assets/brief/11_elme_chat.png`（1:1チャット）
+- `提案資料/assets/brief/12_elme_broadcast.png`（メッセージ配信）
