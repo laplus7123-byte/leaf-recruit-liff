@@ -1,0 +1,239 @@
+/* エントリー専用：問い合わせフォーム型の白背景レイアウト */
+.page-entry {
+  background: #fff;
+  color: #222;
+}
+.page-entry a { color: inherit; }
+
+.entry-head {
+  background: #1a6bb5;
+  color: #fff;
+}
+.entry-head-inner {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 18px 16px 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.entry-logo {
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: #fff;
+}
+.entry-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 16px;
+  font-size: 12px;
+  font-weight: 700;
+}
+.entry-nav a { color: rgba(255,255,255,0.92); }
+.entry-nav a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.entry-main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 28px 16px 56px;
+}
+.entry-demo {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  color: #b8860b;
+  margin-bottom: 14px;
+}
+.entry-en {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  line-height: 1.2;
+  color: #111;
+  margin-bottom: 4px;
+}
+.page-entry h1 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 10px;
+}
+.entry-lead {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 22px;
+  line-height: 1.6;
+}
+
+.entry-form {
+  border-top: 1px solid #e5e5e5;
+}
+.entry-row {
+  display: grid;
+  grid-template-columns: minmax(140px, 220px) 1fr;
+  gap: 12px 20px;
+  padding: 16px 0;
+  border-bottom: 1px solid #e5e5e5;
+  align-items: start;
+}
+.entry-label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding-top: 10px;
+}
+.entry-label .lab {
+  font-size: 13px;
+  font-weight: 700;
+  color: #333;
+  word-break: keep-all;
+}
+.entry-label .req {
+  display: inline-block;
+  background: #e53935;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  padding: 2px 6px;
+  line-height: 1.4;
+}
+.entry-field input,
+.entry-field textarea {
+  width: 100%;
+  background: #f3f3f3;
+  border: 1px solid #ddd;
+  color: #222;
+  padding: 12px 14px;
+  font-size: 14px;
+  font-family: inherit;
+  border-radius: 2px;
+}
+.entry-field input::placeholder,
+.entry-field textarea::placeholder {
+  color: #aaa;
+}
+.entry-field textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+.entry-field .hint {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #888;
+  line-height: 1.5;
+}
+
+.entry-seg {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px;
+}
+.entry-seg label {
+  margin: 0;
+  display: block;
+  background: #f3f3f3;
+  border: 1px solid #ddd;
+  padding: 12px 6px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 700;
+  color: #333;
+  cursor: pointer;
+}
+.entry-seg input { display: none; }
+.entry-seg label:has(input:checked) {
+  border-color: #1a6bb5;
+  background: #e8f1fa;
+  color: #134e86;
+}
+
+.agree {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #333;
+  cursor: pointer;
+  margin: 8px 0 0;
+}
+.agree input {
+  width: 18px;
+  height: 18px;
+  accent-color: #1a6bb5;
+}
+.privacy-link {
+  margin-top: 10px;
+  font-size: 13px;
+}
+.privacy-link a {
+  color: #1a6bb5;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.entry-actions {
+  margin-top: 28px;
+  text-align: center;
+}
+.page-entry .entry-actions button {
+  width: auto;
+  min-width: 200px;
+  margin: 0;
+  background: #111;
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 14px 36px;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+}
+.form-error {
+  margin-top: 12px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 700;
+  color: #e53935;
+}
+
+.privacy {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #e5e5e5;
+}
+.privacy h2 {
+  font-size: 15px;
+  font-weight: 800;
+  margin-bottom: 8px;
+  color: #333;
+}
+.privacy p {
+  font-size: 13px;
+  color: #666;
+  line-height: 1.65;
+}
+.entry-foot {
+  margin-top: 28px;
+  font-size: 11px;
+  color: #999;
+  line-height: 1.5;
+}
+
+@media (max-width: 640px) {
+  .entry-row {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .entry-label { padding-top: 0; }
+  .entry-nav { gap: 10px 12px; font-size: 11px; }
+  .entry-en { font-size: 24px; }
+}

@@ -5,50 +5,171 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>エントリー｜株式会社採用LINEアカウント</title>
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/entry.css">
 <script charset="utf-8" src="https://static.line-scdn.net/liff/edge/2/sdk.js"></script>
 <script src="js/liff-init.js" defer></script>
 </head>
-<body>
-  <div class="wrap">
-    <a class="back" href="index.html">← 採用トップ</a>
-    <p class="demo-tag">デモ会社 · Laplus所有</p>
-    <h1>エントリー</h1>
-    <p class="lead">その場で登録できます。送信内容はデモ用で、本番の選考には使いません。</p>
+<body class="page-entry">
+  <header class="entry-head">
+    <div class="entry-head-inner">
+      <a class="entry-logo" href="index.html">採用LINEアカウント</a>
+      <nav class="entry-nav" aria-label="サイトナビ">
+        <a href="index.html">TOP</a>
+        <a href="recruit.html">募集要項</a>
+        <a href="about.html">会社情報</a>
+        <a href="faq.html">FAQ</a>
+        <a href="entry.html" aria-current="page">エントリー</a>
+      </nav>
+    </div>
+  </header>
 
-    <form id="entryForm" action="thanks.html" method="get">
-      <label>興味のある区分</label>
-      <div class="seg">
-        <label><input type="radio" name="type" value="newgrad" checked><span>新卒</span></label>
-        <label><input type="radio" name="type" value="mid"><span>中途</span></label>
-        <label><input type="radio" name="type" value="info"><span>情報収集</span></label>
+  <main class="entry-main">
+    <p class="entry-demo">デモ会社 · Laplus所有</p>
+    <p class="entry-en">ENTRY</p>
+    <h1>エントリー</h1>
+    <p class="entry-lead">その場で登録できます。送信内容はデモ用で、本番の選考には使いません。</p>
+
+    <form id="entryForm" class="entry-form" action="thanks.html" method="get" novalidate>
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">興味のある区分</span>
+          <span class="req">必須</span>
+        </div>
+        <div class="entry-field">
+          <div class="entry-seg">
+            <label><input type="radio" name="type" value="newgrad" checked><span>新卒</span></label>
+            <label><input type="radio" name="type" value="mid"><span>中途</span></label>
+            <label><input type="radio" name="type" value="info"><span>情報収集</span></label>
+          </div>
+        </div>
       </div>
 
-      <label for="name">お名前</label>
-      <input id="name" name="name" type="text" required placeholder="山田 太郎" autocomplete="name">
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">お名前</span>
+          <span class="req">必須</span>
+        </div>
+        <div class="entry-field">
+          <input id="name" name="name" type="text" required placeholder="山田太郎" autocomplete="name">
+        </div>
+      </div>
 
-      <label for="email">メールアドレス</label>
-      <input id="email" name="email" type="email" required placeholder="you@example.com" autocomplete="email">
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">お名前（フリガナ）</span>
+          <span class="req">必須</span>
+        </div>
+        <div class="entry-field">
+          <input id="kana" name="kana" type="text" required placeholder="ヤマダタロウ" autocomplete="off">
+        </div>
+      </div>
 
-      <label for="tel">電話番号（任意）</label>
-      <input id="tel" name="tel" type="tel" placeholder="090-0000-0000" autocomplete="tel">
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">学校名・会社名</span>
+        </div>
+        <div class="entry-field">
+          <input id="org" name="org" type="text" placeholder="○○大学 / 株式会社○○">
+          <p class="hint">※任意。在学中の方は学校名、社会人の方は会社名を入力してください。</p>
+        </div>
+      </div>
 
-      <label for="note">ひとこと（任意）</label>
-      <textarea id="note" name="note" placeholder="気になっている職種や質問など"></textarea>
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">電話番号</span>
+          <span class="req">必須</span>
+        </div>
+        <div class="entry-field">
+          <input id="tel" name="tel" type="tel" required placeholder="090-0000-0000" autocomplete="tel">
+        </div>
+      </div>
 
-      <button type="submit">送信する</button>
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">メールアドレス</span>
+          <span class="req">必須</span>
+        </div>
+        <div class="entry-field">
+          <input id="email" name="email" type="email" required placeholder="example@example.com" autocomplete="email">
+        </div>
+      </div>
+
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">メールアドレス【確認用】</span>
+          <span class="req">必須</span>
+        </div>
+        <div class="entry-field">
+          <input id="email2" name="email2" type="email" required placeholder="example@example.com" autocomplete="email">
+        </div>
+      </div>
+
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">ご質問・補足</span>
+          <span class="req">必須</span>
+        </div>
+        <div class="entry-field">
+          <textarea id="note" name="note" required placeholder="気になっている職種や質問など"></textarea>
+        </div>
+      </div>
+
+      <div class="entry-row">
+        <div class="entry-label">
+          <span class="lab">「個人情報の取り扱いについて」に同意する</span>
+          <span class="req">必須</span>
+        </div>
+        <div class="entry-field">
+          <label class="agree">
+            <input id="agree" name="agree" type="checkbox" required>
+            <span>同意する</span>
+          </label>
+          <p class="privacy-link"><a href="#privacy">「個人情報の取り扱いについて」を読む</a></p>
+        </div>
+      </div>
+
+      <div class="entry-actions">
+        <button type="submit">送信する</button>
+      </div>
+      <p id="formError" class="form-error" hidden>入力内容を確認してください。</p>
     </form>
 
-    <p class="note">デモのため、データはサーバーに保存されません。完了画面へ進みます。</p>
-    <p class="foot-demo">株式会社採用LINEアカウント（Laplus所有デモ）</p>
-  </div>
+    <section id="privacy" class="privacy">
+      <h2>個人情報の取り扱いについて</h2>
+      <p>本フォームはデモ用です。送信内容はサーバーに保存されず、本番の選考には使用しません。本番運用時は貴社の個人情報保護方針に差し替えます。</p>
+    </section>
+
+    <p class="entry-foot">株式会社採用LINEアカウント（Laplus所有デモ）</p>
+  </main>
+
   <script>
     (function () {
       var p = new URLSearchParams(location.search).get("type");
-      if (!p) return;
-      var map = { newgrad: "newgrad", mid: "mid", info: "info" };
-      var v = map[p] || p;
-      var el = document.querySelector('input[name="type"][value="' + v + '"]');
-      if (el) el.checked = true;
+      if (p) {
+        var el = document.querySelector('input[name="type"][value="' + p + '"]');
+        if (el) el.checked = true;
+      }
+
+      var form = document.getElementById("entryForm");
+      var err = document.getElementById("formError");
+      form.addEventListener("submit", function (e) {
+        var email = document.getElementById("email").value.trim();
+        var email2 = document.getElementById("email2").value.trim();
+        if (email !== email2) {
+          e.preventDefault();
+          err.hidden = false;
+          err.textContent = "メールアドレスが一致しません。";
+          document.getElementById("email2").focus();
+          return;
+        }
+        if (!document.getElementById("agree").checked) {
+          e.preventDefault();
+          err.hidden = false;
+          err.textContent = "個人情報の取り扱いへの同意が必要です。";
+          return;
+        }
+        err.hidden = true;
+      });
     })();
   </script>
 </body>
