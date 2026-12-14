@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>募集要項｜株式会社採用LINEアカウント</title>
+<title>応募要項｜試しサイト（LIFF）</title>
 <link rel="stylesheet" href="css/style.css">
 <script charset="utf-8" src="https://static.line-scdn.net/liff/edge/2/sdk.js"></script>
 <script src="js/liff-init.js" defer></script>
@@ -11,43 +11,41 @@
 <body>
   <div class="wrap">
     <a class="back" href="index.html">← 採用トップ</a>
-    <p class="demo-tag">デモ会社 · Laplus所有</p>
-    <p class="brand">RECRUIT</p>
-    <h1>募集要項</h1>
-    <p class="lead">いま公開中のサンプル職種です。応募は新卒／中途の区分から進みます。</p>
+    <p class="demo-tag">試し内容 · 条件は先方確認後に本番へ差し替え</p>
+    <p class="brand">REQUIREMENTS</p>
+    <h1>応募要項</h1>
+    <p class="lead">公開中の募集概要です。詳細は職種ページへ進んでください。</p>
 
-    <section class="path-pick" aria-label="応募区分" style="margin-bottom:18px;">
-      <h2 class="path-q">どちらの採用に応募しますか？</h2>
-      <div class="path-grid">
-        <a class="path-card" href="entry-newgrad.html">
-          <b>新卒</b>
-          <span>新卒用の応募ページへ</span>
-        </a>
-        <a class="path-card" href="entry-mid.html">
-          <b>中途</b>
-          <span>中途用の応募ページへ</span>
-        </a>
-      </div>
-    </section>
+    <div class="tabs" aria-label="ページ切替">
+      <a href="faq.html">よくある質問</a>
+      <a href="recruit.html" aria-current="page">応募要項</a>
+    </div>
 
-    <a class="job" href="recruit-newgrad.html">
-      <div class="type">新卒採用</div>
-      <div class="role">総合職（2027年卒）</div>
-      <p>企画・制作・運用を横断して経験。採用LINEの現場で、仕組みづくりを学びます。</p>
-    </a>
+    <div class="role-block">
+      <div class="role-label">新卒採用　総合職</div>
+      <table class="tbl">
+        <tr><th>対象</th><td>卒業見込み・既卒（目安：入社時おおむね30歳未満）</td></tr>
+        <tr><th>勤務地</th><td>本社（詳細は面談でご案内）</td></tr>
+        <tr><th>選考</th><td>エントリー → 面談 → 最終面談</td></tr>
+      </table>
+      <a class="btn" href="recruit-newgrad.html" style="margin-top:10px;">新卒・詳細を見る</a>
+      <a class="btn ghost" href="entry-newgrad.html">新卒でエントリー</a>
+    </div>
 
-    <a class="job" href="recruit-mid.html">
-      <div class="type">中途採用</div>
-      <div class="role">Webディレクター</div>
-      <p>採用サイト・LIFF・配信企画の進行管理。クライアントワーク経験を活かせます。</p>
-    </a>
+    <div class="role-block">
+      <div class="role-label">中途採用　職種例</div>
+      <table class="tbl">
+        <tr><th>職種例</th><td>Webディレクター／クリエイティブ など</td></tr>
+        <tr><th>対象</th><td>就業経験のある方（職種により経験を確認）</td></tr>
+        <tr><th>勤務地</th><td>職種ごとに異なる</td></tr>
+        <tr><th>選考</th><td>エントリー → 面談 → 最終面談</td></tr>
+      </table>
+      <a class="btn" href="recruit-mid.html" style="margin-top:10px;">中途・詳細を見る</a>
+      <a class="btn ghost" href="entry-mid.html">中途でエントリー</a>
+    </div>
 
-    <a class="job" href="recruit-mid.html#creator">
-      <div class="type">中途採用</div>
-      <div class="role">クリエイティブ職（バナー／LP）</div>
-      <p>採用訴求のビジュアル制作。提案資料や配信クリエイティブも担当します。</p>
-    </a>
-    <p class="foot-demo">サンプル募集です。条件・人数はデモ用の仮設定です。</p>
+    <a class="btn ghost" href="faq.html">よくある質問</a>
+    <p class="foot-demo">試し用の応募要項です。正式な条件・人数は確認後に差し替えます。</p>
   </div>
 </body>
 </html>
